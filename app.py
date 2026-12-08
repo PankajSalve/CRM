@@ -363,7 +363,7 @@ if not st.session_state.authenticated:
         st.markdown(
             """
             <div class="app-header">
-                <h1>🎓 Department Admission CRM</h1>
+                <h1>🎓CRM</h1>
                 <p>Centralized Student Outreach, Calling & Daily Activity Tracker</p>
             </div>
             """,
