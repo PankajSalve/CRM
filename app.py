@@ -9,7 +9,7 @@ import streamlit as st
 
 # --- PAGE CONFIGURATION ---
 st.set_page_config(
-    page_title="Department Admission CRM",
+    page_title="CRM",
     page_icon="🎓",
     layout="wide",
     initial_sidebar_state="collapsed",
@@ -405,8 +405,8 @@ if not st.session_state.authenticated:
                     else:
                         st.error("Invalid username or password.")
 
-        with st.expander("Default Admin Login Credentials"):
-            st.code("Username: admin\nPassword: admin")
+        # with st.expander("Default Admin Login Credentials"):
+        #     st.code("Username: admin\nPassword: admin")
     st.stop()
 
 
